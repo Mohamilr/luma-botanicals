@@ -12,6 +12,27 @@ export const metadata: Metadata = {
   title: "Luma Botanicals | Organic Skincare",
   description:
     "A premium organic skincare landing page built with Next.js, TypeScript, and Tailwind CSS.",
+  openGraph: {
+    title: "Luma Botanicals | Organic Skincare",
+    description:
+      "A premium organic skincare landing page built with Next.js, TypeScript, and Tailwind CSS.",
+    type: "website",
+    images: [
+      {
+        url: "https://res.cloudinary.com/dvbwpicno/image/upload/v1783447168/Upwork%20apps/Luma/yjfowqmeoz0vqtjzdqgy.png",
+        alt: "Luma Botanicals organic skincare collection",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Luma Botanicals | Organic Skincare",
+    description:
+      "A premium organic skincare landing page built with Next.js, TypeScript, and Tailwind CSS.",
+    images: [
+      "https://res.cloudinary.com/dvbwpicno/image/upload/v1783447168/Upwork%20apps/Luma/yjfowqmeoz0vqtjzdqgy.png",
+    ],
+  },
   icons: {
     icon: "/favicon.svg",
   },
